@@ -1,0 +1,32 @@
+LAPORAN EVALUASI MODEL CNN
+Pengenalan Motif Uis Nipes Karo
+============================================================
+
+Jumlah gambar uji : 350
+Jumlah kelas      : 7
+
+CLASSIFICATION REPORT
+------------------------------------------------------------
+                     precision    recall  f1-score   support
+
+    bukan motif uis       0.98      1.00      0.99        50
+kain tidak dikenali       1.00      1.00      1.00        50
+     uis beka buluh       1.00      1.00      1.00        50
+           uis gara       0.86      0.96      0.91        50
+          uis gatip       0.83      1.00      0.91        50
+           uis julu       1.00      0.66      0.80        50
+     uis ragi barat       1.00      1.00      1.00        50
+
+           accuracy                           0.95       350
+          macro avg       0.95      0.95      0.94       350
+       weighted avg       0.95      0.95      0.94       350
+
+CONFUSION MATRIX
+------------------------------------------------------------
+[[50  0  0  0  0  0  0]
+ [ 0 50  0  0  0  0  0]
+ [ 0  0 50  0  0  0  0]
+ [ 1  0  0 48  1  0  0]
+ [ 0  0  0  0 50  0  0]
+ [ 0  0  0  8  9 33  0]
+ [ 0  0  0  0  0  0 50]]
